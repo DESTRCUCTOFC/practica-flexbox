@@ -21,7 +21,25 @@ main{
     display: flex;
     gap: 16px;
 
+}
 
+header{
+    display: flex;
+    height: 100px;
+    justify-content: center;
+    align-items: center;
+}
+
+footer{
+    display: flex;
+    height: 60px;
+    justify-content: center;
+    align-items: center;
+}
+
+nav{
+    display: flex;
+    justify-content: space-evenly;
 }
 
 article{
@@ -31,7 +49,6 @@ article{
     display: flex;
     flex-direction: column;
     gap: 16px;
-    
 }
 
 aside{
